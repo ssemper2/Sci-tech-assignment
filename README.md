@@ -1,1 +1,2 @@
 # Sci-tech-assignment
+The dataset shows some of the tallest people in the world and includes information such as each person's height, country, continent, birth year, occupation, and whether they are still alive.
